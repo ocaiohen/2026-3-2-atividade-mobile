@@ -18,10 +18,10 @@ LinkedIn: [Link do LinkedIn](https://www.linkedin.com/in/caiohcsdev/)
 
 ### Frontend mobile no navegador
 
-> Publica aqui o print da aplicação react native no navegador
+![Print navegador](expo-no-navegador.PNG)
 
 ### Frontend mobile no celular
 
-> Publica aqui o print da aplicação react native no celular
+![Print mobile](expo-mobile.PNG)
 
 ---
