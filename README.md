@@ -12,7 +12,9 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+Nome: Caio Henrique Cruz da Silva
+GitHub: [Link do GitHub](https://github.com/ocaiohen)
+LinkedIn: [Link do LinkedIn](https://www.linkedin.com/in/caiohcsdev/)
 
 ### Frontend mobile no navegador
 
