@@ -22,6 +22,6 @@ LinkedIn: [Link do LinkedIn](https://www.linkedin.com/in/caiohcsdev/)
 
 ### Frontend mobile no celular
 
-![Print mobile](expo-mobile.PNG)
+![Print mobile](expo-mobile.jpeg)
 
 ---
